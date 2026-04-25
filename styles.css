@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  background: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1600') center/cover fixed;
+  color: #FFF8DC;
+  font-family: 'Georgia', serif;
+}
+
+.intro {
+  text-align: center;
+  padding: 80px 20px;
+  background: rgba(30, 15, 10, 0.85);
+  border-bottom: 4px solid #8B4513;
+}
+
+#vibrate-text {
+  font-size: 3rem;
+  margin: 0 0 20px 0;
+  color: #FFD700;
+  text-shadow: 2px 2px 8px #000;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.timeline {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #DEB887;
+}
+
+.content {
+  display: flex;
+  padding: 40px 20px;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: rgba(92, 64, 51, 0.9);
+  margin-top: 30px;
+  border-radius: 12px;
+}
+
+.song-samples {
+  flex: 2;
+}
+
+.lessons-link {
+  flex: 1;
+  background: #3E2723;
+  padding: 30px;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+h2 {
+  margin-top: 0;
+  color: #FFD700;
+}
+
+.video-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 16px;
+}
+
+.video-row::-webkit-scrollbar { display: none; }
+
+.video-row video {
+  flex-shrink: 0;
+  width: 250px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #2C1B17;
+}
+
+.btn {
+  display: inline-block;
+  background: #8B4513;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #A0522D;
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+  }
+  #vibrate-text {
+    font-size: 2rem;
+  }
+}
+.
